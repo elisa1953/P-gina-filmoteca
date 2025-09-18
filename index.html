@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filmoteca</title>
+    <link rel="stylesheet" href="./archivocss/filmoteca.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Mi Filmoteca</h1>
+        <form id="form-agregar-pelicula" class="formulario-pelicula">
+            <input type="text" id="nombre" placeholder="Nombre de la película" required>
+            <input type="number" id="anioEstreno" placeholder="Año de estreno" required>
+            <input type="text" id="genero" placeholder="Género" required>
+            <input type="text" id="caratula" placeholder="URL de la carátula (opcional)">
+            <input type="text" id="descripcion" placeholder="Descripción" required>
+            <button type="submit">Agregar película</button>
+        </form>
+        <div id="peliculas-container" class="peliculas-container">
+            <!-- Las tarjetas de películas se insertarán aquí mediante JavaScript -->
+        </div>
+    </div>
+    <script src="./archivojs/filmoteca.js"></script>
+</body>
+</html>
