@@ -104,3 +104,10 @@ h1 {
 .formulario-pelicula button:hover {
   background: #217dbb;
 }
+.estrella {
+  transition: color 0.2s;
+  margin-right: 2px;
+}
+.estrella:hover {
+  color: orange;
+}
